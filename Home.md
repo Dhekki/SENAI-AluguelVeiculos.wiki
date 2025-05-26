@@ -10,6 +10,9 @@ Bem-vindo à Wiki do projeto **Sistema de Locadora de Veículos**! Aqui você en
 - 🔗 [Acesse a Wiki com instruções para clonar o repositório](https://github.com/Dhekki/SENAI-AluguelVeiculos/wiki/Instruções-para-clonar-o-repositório)  
   Aprenda a clonar o projeto para sua máquina local e começar a contribuir com o desenvolvimento.
 
+- 🔗 [Organização do Projeto](https://github.com/Dhekki/SENAI-AluguelVeiculos/wiki/Organização-do-Projeto)  
+  Aprenda a manter uma boa organização no projeto.
+
 ---
 
 Se tiver dúvidas ou sugestões, fique à vontade para abrir uma issue ou entrar em contato com a equipe do projeto.
